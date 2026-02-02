@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI-Powered Content Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI-Powered Content Generator</h1>
+    <p>Ask questions, summarize text, or spark ideas with Gemini AI</p>
+  </header>
+
+  <main>
+    <section class="feature" id="ask-me-anything">
+      <h2>Ask Me Anything</h2>
+      <input type="text" id="questionInput" placeholder="Type your question here" />
+      <button id="askButton">Ask</button>
+      <div class="output" id="answerOutput"></div>
+    </section>
+
+    <section class="feature" id="quick-summarizer">
+      <h2>Quick Summarizer</h2>
+      <textarea id="textToSummarize" rows="5" placeholder="Paste text to summarize"></textarea>
+      <button id="summarizeButton">Summarize</button>
+      <div class="output" id="summaryOutput"></div>
+    </section>
+
+    <section class="feature" id="idea-spark">
+      <h2>Idea Spark</h2>
+      <input type="text" id="ideaInput" placeholder="What ideas do you want?" />
+      <button id="ideaButton">Get Ideas</button>
+      <div class="output" id="ideasOutput"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
